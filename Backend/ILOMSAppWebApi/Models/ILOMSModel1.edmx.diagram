@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="726f0de8588b45929a04ed48e5c4e0f9" Name="Diagram1" ZoomLevel="82">
+        <EntityTypeShape EntityType="ILOMSDBModel.Admin" Width="1.5" PointX="3" PointY="16.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.AssistantDirector" Width="1.5" PointX="3" PointY="20.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Companies_JobFair" Width="1.5" PointX="7.5" PointY="25.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Company" Width="1.5" PointX="3" PointY="25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Company_Technologies" Width="1.5" PointX="10.25" PointY="30" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Interview_Scheduling" Width="1.5" PointX="5.25" PointY="22.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.JobApplication" Width="1.5" PointX="9.75" PointY="33.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.JobFair" Width="1.5" PointX="5.25" PointY="29.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.JobFair_Applications" Width="1.5" PointX="7.5" PointY="21.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.JobFair_Invitations" Width="1.5" PointX="10.5" PointY="21.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.JobInternship" Width="1.5" PointX="7.5" PointY="29.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Mou" Width="1.5" PointX="8.5" PointY="15.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Notification" Width="1.5" PointX="3" PointY="29.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Seminar" Width="1.5" PointX="5.25" PointY="15.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Student_JobFairs" Width="1.5" PointX="10.5" PointY="25.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Student_Projects" Width="1.5" PointX="7.5" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Student_Skills" Width="1.5" PointX="7.5" PointY="10.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Student_Technologies" Width="1.5" PointX="13.25" PointY="22.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Student" Width="1.5" PointX="5.25" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Technology" Width="1.5" PointX="8" PointY="38.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.User_OTPs" Width="1.5" PointX="3" PointY="33.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ILOMSDBModel.User" Width="1.5" PointX="0.75" PointY="24.125" IsExpanded="true" />
+        <AssociationConnector Association="ILOMSDBModel.fk_admin_user" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_seminar_admin" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_ad_user" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_companiesjf_ad" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_interview_ad" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_invitation_ad" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_jfapp_ad" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_jobfair_ad" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_mou_ad" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_studentjf_ad" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_companiesjf_company" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_companiesjf_jobfair" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.FK__JobInterns__c_id__339FAB6E" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_company" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_company_user" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_interview_company" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_interview_company_admin" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_invitation_company" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_mou_company" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_tech_company" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_interview_student" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_jobapp_job" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_jobapp_student" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.FK__JobIntern__jf_id__3493CFA7" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_invitation_jobfair" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_jfapp_jobfair" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_studentjf_jobfair" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_jfapp_student" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_jfapp_user" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_receiver_user" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_studentjf_student" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_student_project" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_student_skills" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_student" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_tech" ManuallyRouted="false" />
+        <AssociationConnector Association="ILOMSDBModel.fk_otp_user" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="ILOMSDBModel.JobInternshipSkill" Width="1.5" PointX="9.75" PointY="41.25" />
+        <AssociationConnector Association="ILOMSDBModel.FK__JobIntern__jobin__44952D46" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Student_Cgpa" Width="1.5" PointX="7.5" PointY="2" />
+        <AssociationConnector Association="ILOMSDBModel.FK_StudentCgpa_Students" />
+        <EntityTypeShape EntityType="ILOMSDBModel.CourseDetail" Width="1.5" PointX="7.875" PointY="40.75" />
+        <EntityTypeShape EntityType="ILOMSDBModel.CourseName" Width="1.5" PointX="0.75" PointY="0.75" />
+        <AssociationConnector Association="ILOMSDBModel.FK_CourseDetails_Students" />
+        <AssociationConnector Association="ILOMSDBModel.FK__JobIntern__ad_id__0E04126B" />
+        <EntityTypeShape EntityType="ILOMSDBModel.JobInternshipCourseRequirement" Width="1.5" PointX="9.75" PointY="46.875" />
+        <AssociationConnector Association="ILOMSDBModel.FK_JobInternshipCourseRequirements_JobInternships" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Internship_Attendance_Grade" Width="1.5" PointX="12" PointY="33.875" />
+        <AssociationConnector Association="ILOMSDBModel.fk_attendance_app" />
+        <EntityTypeShape EntityType="ILOMSDBModel.InternshipFeedback" Width="1.5" PointX="13" PointY="28.75" />
+        <AssociationConnector Association="ILOMSDBModel.FK__Internshi__app_i__4DE98D56" />
+        <AssociationConnector Association="ILOMSDBModel.FK__Internshi__jobin__4EDDB18F" />
+        <EntityTypeShape EntityType="ILOMSDBModel.InternshipFeedbackTask" Width="1.5" PointX="15" PointY="34.125" />
+        <AssociationConnector Association="ILOMSDBModel.FK__Internshi__app_i__1387E197" />
+        <AssociationConnector Association="ILOMSDBModel.FK__Internshi__jobin__147C05D0" />
+        <EntityTypeShape EntityType="ILOMSDBModel.InternshipStarFeedback" Width="1.5" PointX="3.375" PointY="0.75" />
+        <EntityTypeShape EntityType="ILOMSDBModel.CompanyStudentFeedback" Width="1.5" PointX="13" PointY="16.375" />
+        <AssociationConnector Association="ILOMSDBModel.FK_CompanyFeedback_Company" />
+        <AssociationConnector Association="ILOMSDBModel.FK_CompanyFeedback_JobApplication" />
+        <AssociationConnector Association="ILOMSDBModel.FK_CompanyFeedback_JobInternship" />
+        <AssociationConnector Association="ILOMSDBModel.FK_CompanyFeedback_Student" />
+        <EntityTypeShape EntityType="ILOMSDBModel.Skill" Width="1.5" PointX="0.75" PointY="3.875" />
+        <AssociationConnector Association="ILOMSDBModel.FK_Student_Skills_Skill" />
+        <EntityTypeShape EntityType="ILOMSDBModel.CompanyStudentFeedbackTask1" Width="1.5" PointX="16" PointY="24.25" />
+        <AssociationConnector Association="ILOMSDBModel.FK_CompanyFeedback_Company1" />
+        <AssociationConnector Association="ILOMSDBModel.FK_CompanyFeedback_JobApplication1" />
+        <AssociationConnector Association="ILOMSDBModel.FK_CompanyFeedback_JobInternship1" />
+        <AssociationConnector Association="ILOMSDBModel.FK_CompanyFeedback_Student1" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

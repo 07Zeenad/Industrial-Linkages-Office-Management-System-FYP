@@ -1,0 +1,24 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.log
+packages/
+
+# React / React Native
+node_modules/
+build/
+dist/
+.expo/
+*.apk
+*.keystore
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment / Secret Files
+appsettings.Development.json
+.env
